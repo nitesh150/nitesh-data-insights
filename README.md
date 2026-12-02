@@ -1,11 +1,11 @@
 ![Nitesh - Data Analyst](<assets/profile_banner.png>)
 👋 **Hi, I'm Nitesh**
 
-📊 **Data Analyst | Business Intelligence Consultant**
+📊 **Data Analyst | Business Intelligence | Power BI | Data Analytics**
 
-**Turning Data into Insights | Building Smarter Business Decisions**
+**Turning data into meaningful insights and building solutions that support smarter business decisions.**
 
-I'm a Data Analyst passionate about transforming raw data into meaningful insights, developing impactful dashboards, and supporting data-driven business decisions. I enjoy working with data analytics, automation, and business intelligence solutions to solve real-world business problems.
+I'm a Data Analyst passionate about transforming raw data into actionable insights through data analysis, business intelligence, and interactive reporting. I enjoy working with data to identify trends, understand business performance, and communicate insights effectively.
 
 🛠️ Technical Skills & Tools
 
@@ -42,7 +42,16 @@ I'm a Data Analyst passionate about transforming raw data into meaningful insigh
       Data Analytics                     |    Data processing and analysis                |   Databricks
 
 
-_Project links will be added as repositories are published._
+
+### 1. Enterprise Banking – Credit Risk & Portfolio Intelligence Platform
+Power BI project covering credit risk, NPA analysis, customer portfolio, branch performance, and collections.
+
+🔗 [View Project Details](https://github.com/nitesh150/enterprise-banking-credit-risk-analytics)
+
+### 2. Enterprise Insurance – Policy, Premium & Claims Analytics
+Power BI Paginated Report project covering policy performance, premium collections, claims, and parameter-driven reporting.
+
+🔗 [View Project Details](https://github.com/nitesh150/insurance-paginated-report-analytics)
 
 
 🤝 **Let's Connect!**
